@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloudstream 3 VN</title>
+  <style>
+    :root {
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --link: #0b69c7;
+      --border: #e5e7eb;
+      --info-bg: #e0f2fe;
+      --info-fg: #0369a1;
+      --note-bg: #dcfce7;
+      --note-fg: #15803d;
+    }
+    body {
+      margin: 0;
+      padding: 24px 12px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 28px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 24px;
+      text-align: center;
+      font-size: 2rem;
+    }
+    h2 {
+      margin: 24px 0 12px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    a {
+      color: var(--link);
+      word-break: break-word;
+    }
+    .box {
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+    .box-info {
+      background: var(--info-bg);
+      color: var(--info-fg);
+    }
+    .box-note {
+      background: var(--note-bg);
+      color: var(--note-fg);
+    }
+    .box-title {
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .meta {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Cloudstream 3 VN</h1>
+
+    <section class="box box-info">
+      <p class="box-title">Giới thiệu</p>
+      <ul>
+        <li>Link tải app: <a href="https://github.com/recloudstream/cloudstream/releases/tag/v4.7.0" target="_blank" rel="noopener noreferrer">https://github.com/recloudstream/cloudstream/releases/tag/v4.7.0</a></li>
+      </ul>
+    </section>
+
+    <section class="box box-info">
+      <p class="box-title">Hướng dẫn cài repo</p>
+      <ul>
+        <li>Bước 1:
+          <ul>
+            <li>Cách 1. NHẤN vào tên repo để cài đặt</li>
+            <li>Cách 2. Vào cài đặt &gt; Tiện ích mở rộng &gt; Thêm kho lưu trữ. Dán link repo và mở tiện ích</li>
+          </ul>
+        </li>
+        <li>Bước 2: Nhấn vào nút tải để tải các nguồn phim muốn xem</li>
+        <li>Bước 3: Về trang chủ nhấn vào chữ None để chọn nguồn</li>
+      </ul>
+    </section>
+
+    <section class="box box-note">
+      <p class="box-title">
+        <a href="cloudstreamrepo://lnk.ink/zeromv" target="_blank" rel="noopener noreferrer">HHTQ</a>
+        (<a href="https://bom.so/mrbume02" target="_blank" rel="noopener noreferrer">https://bom.so/mrbume02</a>)
+      </p>
+      <p>Cần dùng bản 4.7 từ github, bản cũ và bản mod sẽ lỗi.</p>
+    </section>
+
+    <section class="box box-info">
+      <p class="box-title">Hướng dẫn các plugin trong repo tiện ích</p>
+
+      <h2>Monplayer</h2>
+      <ul>
+        <li>Vào cài đặt, tiện ích mở rộng, kéo xuống tiện ích Monplayer</li>
+        <li>Nhấn vào nút cài đặt gần nút xóa tiện ích để thêm link</li>
+        <li>Nhập đủ tên, link và loại để sử dụng</li>
+      </ul>
+
+      <h2>Stremio</h2>
+      <ul>
+        <li>Vào cài đặt, tiện ích mở rộng, kéo xuống tiện ích Stremio</li>
+        <li>Nhấn vào nút cài đặt gần nút xóa tiện ích để thêm link</li>
+        <li>Khi thêm stremio có 2 loại StremioX (Khuyên dùng) và StremioC (Tuỳ link hỗ trợ)<br>
+          Loại X dùng được với mọi loại tiện ích của stremio còn loại C chỉ loại nào hỗ trợ giao diện mới dùng đc</li>
+        <li>Ví dụ một số link Stremio:
+          <ul>
+            <li><a href="https://thepiratebay-plus.strem.fun/" target="_blank" rel="noopener noreferrer">https://thepiratebay-plus.strem.fun</a> (Không dùng được StremioC)</li>
+            <li><a href="https://torrentio.strem.fun/" target="_blank" rel="noopener noreferrer">https://torrentio.strem.fun</a> (Không dùng được StremioC)</li>
+            <li><a href="https://nuviostreams.hayd.uk/" target="_blank" rel="noopener noreferrer">https://nuviostreams.hayd.uk</a> (Không dùng được StremioC)</li>
+            <li><a href="https://ytztvio.vercel.app/" target="_blank" rel="noopener noreferrer">https://ytztvio.vercel.app</a> (Không dùng được StremioC)</li>
+            <li><a href="https://fshare.gaixixon.workers.dev/userid:secret" target="_blank" rel="noopener noreferrer">https://fshare.gaixixon.workers.dev/userid:secret</a> (Dùng được StremioC, cần tk mk fshare)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>Fshare</h2>
+      <ul>
+        <li>Vào cài đặt, tiện ích mở rộng, kéo xuống tiện ích Fshare</li>
+        <li>Nhấn vào nút cài đặt gần nút xóa tiện ích để đăng nhập</li>
+        <li>Có file bị lỗi không phát được, không có âm thanh thì hãy giữ vào tập phim chọn phát bằng VLC Player tải trên play store</li>
+        <li>Tìm Fshare mặc định sẽ ẩn, cần vào bộ lọc tìm kiếm để bật</li>
+        <li>Thêm folder sẽ hiện các file và folder trong fshare favorite</li>
+        <li>Khi bạn không muốn sử dụng tất cả các nguồn Fshare có thể vào phần list provider để tắt bớt các mục không cần</li>
+      </ul>
+
+      <h2>IPTV</h2>
+      <ul>
+        <li>Vào cài đặt, tiện ích mở rộng, kéo xuống tiện ích IPTV</li>
+        <li>Nhấn vào nút cài đặt gần nút xóa tiện ích để thêm link</li>
+        <li>Không hỗ trợ định dạng udp</li>
+      </ul>
+
+      <h2>Cross-Device Sync</h2>
+      <ul>
+        <li>Đăng nhập vào tài khoản GitHub của bạn (<a href="https://github.com/" target="_blank" rel="noopener noreferrer">https://github.com/</a>).</li>
+        <li>Tạo một project mới (<a href="https://www.youtube.com/watch?v=Uulp9KIqJ2c" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=Uulp9KIqJ2c</a>). Ghi lại số project (không ấn vào chỉ cần tạo và ghi lại số là được, xem video chỉ cần xem 35 giây đâu là được, phần sau sẽ không viên quan).</li>
+        <li>Số project này không dùng chung được với các plugin khác như ultima,...</li>
+        <li>Truy cập <a href="https://github.com/settings/tokens/new" target="_blank" rel="noopener noreferrer">https://github.com/settings/tokens/new</a></li>
+        <li>Ở "Expiration" chọn "No expiration."</li>
+        <li>Kéo xuống tích chọn "Project"</li>
+        <li>Nhấn "Generate token" và ghi lại mã token</li>
+        <li>Nhập token và project number vừa lấy được vào repo Cross-Device Sync và bật cả 2 tuỳ chọn backup và restore</li>
+        <li>Lưu ý: Backup (Sao lưu) lên github là liên tục khi bật app, còn restore (Khôi phục) chỉ diễn ra khi khởi động lại app. Hoạt động được với file backup dưới 2mb, 3mb</li>
+      </ul>
+    </section>
+
+    <footer class="meta">
+      <span>Pub: 01 Sep 2025 15:18 UTC</span>
+      <span>Edit: 22 Aug 2026 05:01 UTC</span>
+      <span>Views: 37158</span>
+    </footer>
+  </main>
+</body>
+</html>
